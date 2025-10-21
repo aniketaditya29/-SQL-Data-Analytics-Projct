@@ -11,12 +11,14 @@ This repository contains SQL queries designed to help data analysts and BI profe
 ⦁	Schemas.sql
 
 
-## CSV FILES ---->  1. Gold.fact_sales
+## CSV FILES ---->  
+  1. Gold.fact_sales
  		                2. Gold.dim_customers
  		                3. Gold.dim_products
 
 
-## SQL Queries ---->  1. Cumulative Analysis
+## SQL Queries ---->  
+1. Cumulative Analysis
  		                  2. Trend Analysis Over Time
  		                  3. Data Segmentation
  		                  4. Part to Whole (Proportional Analysis)
@@ -25,4 +27,5 @@ This repository contains SQL queries designed to help data analysts and BI profe
  		                  7. Product Report          ---- Final report analysis based on the product details
 
 
-##TOOLS :  SQL(Schemas, windows function, cte's)
+##TOOLS : 
+SQL(Schemas, windows function, cte's)
